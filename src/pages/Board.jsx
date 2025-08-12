@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom';
 
 const Board = () => {
     const dummy = [
@@ -6,22 +7,19 @@ const Board = () => {
         { id: 2, title: "URL 파라미터 이해하기" },
         { id: 3, title: "NavLink와 활성 스타일" },
     ];
-
     return (
-        <Section>
-            <h1> 게시글 </h1>
+        <section>
+            <h1>BOARD</h1>
             <ul>
-                {dummy.map(data => (
-                    <li key={data.id}>
-                        <Link to={`/board/${data.id}`}>
-                            {data.id} - {data.title}
+                {dummy.map((b) => (
+                    <li key={b.id}>
+                        <Link to={`/board/${b.id}`}>
+                            {b.id} -   {b.title}
                         </Link>
                     </li>
                 ))}
-
             </ul>
-        </Section>
-
+        </section>
     )
 }
 

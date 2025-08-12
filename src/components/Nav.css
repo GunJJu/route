@@ -1,6 +1,8 @@
 nav {
     display: flex;
     justify-content: space-between;
+    padding: 20px 10px;
+    border-bottom: 1px solid #eee;
 }
 
 .nav-list {
@@ -9,6 +11,6 @@ nav {
 }
 
 .nav-list li a.active {
-    color: red;
+    color: #f00;
     font-weight: bold;
 }

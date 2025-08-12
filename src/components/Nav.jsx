@@ -3,10 +3,11 @@ import { NavLink } from 'react-router-dom'
 import './Nav.css'
 
 const Nav = () => {
+
     return (
         <nav>
             <h1><a href="/">Title</a></h1>
-            <ul className='nav-list'>
+            <ul className="nav-list">
                 <li>
                     <NavLink to="/">홈</NavLink>
                 </li>

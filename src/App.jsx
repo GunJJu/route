@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react'
+import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import Nav from './components/Nav'
 import About from './pages/About'
@@ -6,9 +6,9 @@ import Board from './pages/Board'
 import Home from './pages/Home'
 import Notfound from './pages/Notfound'
 import BoardDetail from './pages/BoardDetail'
+import Footer from './components/Footer'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <div>
@@ -20,6 +20,7 @@ function App() {
         <Route path='/board/id' element={<BoardDetail />} />
         <Route path='*' element={<Notfound />} />
       </Routes>
+      <Footer />
     </div>
   )
 }
