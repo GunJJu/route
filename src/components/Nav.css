@@ -1,0 +1,14 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-list {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-list li a.active {
+    color: red;
+    font-weight: bold;
+}
